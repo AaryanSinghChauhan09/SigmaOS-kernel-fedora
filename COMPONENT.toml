@@ -1,0 +1,23 @@
+# ---
+# schema: .sigmaos-component JSON schema (see https://example.com/sigmaos-component-spec)
+# ---
+[component]
+name = "sigmaos-kernel-fedora"
+kind = "kernel"
+version = "39.20230306"
+format = "dnf-pkg"
+tier = 1
+stability = "scaffold"
+language = "c"
+description = "Fedora kernel meta‑component for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distro‑specific boot‑parameters."
+upstream = []
+
+[contract]
+provides = ["kernel"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "dnf install kernel succeeds on a Fedora test VM"
+next_milestone = "Add kernel‑parameter injection into the boot loader"
+# ---
