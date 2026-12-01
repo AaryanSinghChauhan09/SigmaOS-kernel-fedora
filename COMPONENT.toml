@@ -9,7 +9,7 @@ version = "39.20230306"
 format = "dnf-pkg"
 id = "sigmaos-kernel-fedora"
 license = "GPL-3.0-or-later"
-description = "Fedora kernel meta‑component for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distro‑specific boot‑parameters.""
+description = "Fedora kernel meta‑component for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distro‑specific boot‑parameters."
 
 [component.metadata]
 category = "sigmaos"
