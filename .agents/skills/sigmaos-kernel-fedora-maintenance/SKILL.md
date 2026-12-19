@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-fedora-maintenance
-description: Maintain SigmaOS-kernel-fedora (sigmaos): Fedora kernel meta‑component for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distro‑specific boot‑parameters.
+description: "Maintain SigmaOS-kernel-fedora (sigmaos): Fedora kernel meta‑component for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distro‑specific boot‑parameters."
 ---
 
 # SigmaOS-kernel-fedora Maintenance & Parity Skill
