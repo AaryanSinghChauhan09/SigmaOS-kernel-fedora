@@ -1,6 +1,6 @@
 # SigmaOS-kernel-fedora Component Wiki
 
-Fedora kernel meta‑component for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distro‑specific boot‑parameters.
+Fedora kernel meta‑component for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distro‑specific boot‑parameters
 
 ## Overview
 
