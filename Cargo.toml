@@ -3,7 +3,7 @@ name = "sigmaos-kernel-fedora"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Fedora kernel metaâcomponent for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distroâspecific bootâparameters."
+description = "Fedora kernel meta‑component for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distro‑specific boot‑parameters."
 [[bin]]
 name = "sigmaos-kernel-fedora"
 path = "src/main.rs"
