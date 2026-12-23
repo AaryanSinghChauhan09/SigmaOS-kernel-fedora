@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-kernel-fedora"
+name = "SigmaOS-kernel-fedora"
 kind = "kernel"
 version = "39.20230306"
 format = "dnf-pkg"
