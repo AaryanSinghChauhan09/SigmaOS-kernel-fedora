@@ -10,7 +10,7 @@ format = "dnf-pkg"
 id = "sigmaos-kernel-fedora"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Fedora kernel meta‑component for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distro‑specific boot‑parameters."
+description = "Fedora kernel meta-component: dnf package plan, dracut modules, kernel cmdline"
 
 [component.metadata]
 category = "sigmaos"
@@ -18,12 +18,12 @@ branch = "main"
 docs = "github-wiki"
 
 [contract]
-provides = ["kernel"]
+provides = ["kernel", "fedora-kernel-profile", "dracut-plan", "kernel-cmdline"]
 depends_on = []
 
 [maturity]
-status = "Stable"
-test_evidence = "Component builds and functions correctly"
-next_milestone = "Integration with system profile"
+status = "Beta"
+test_evidence = "6 tests green; CLI e2e verified (demo/params/plan/modules/conf/packages)"
+next_milestone = "kernel flavors (kernel-rt), UKI/systemd-boot path, akmods, livepatch"
 
 # ---
