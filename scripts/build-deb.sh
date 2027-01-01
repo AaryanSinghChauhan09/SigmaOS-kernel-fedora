@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Fedora kernel meta-component: dnf package plan, dracut modules, kernel cmdline
- Fedora kernel meta-component: dnf package plan, dracut modules, kernel cmdline
+ SigmaOS component: Fedora kernel meta-component: dnf package plan, dracut modules, kernel cmdline
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
