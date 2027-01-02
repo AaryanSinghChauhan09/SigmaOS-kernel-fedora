@@ -1,6 +1,7 @@
 ## SigmaOS-kernel-fedora
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kernel-fedora — Development Plan
 - [kernel-fedora_Wiki](kernel-fedora_Wiki.md) — SigmaOS-kernel-fedora Component Wiki
 
 ## Fleet
